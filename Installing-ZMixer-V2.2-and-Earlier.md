@@ -1,4 +1,3 @@
-## Setup
 # As of Version 3, the app will automatically set itself up, so the instructions below are for versions < 3.0
 
 To use the application, audio must be routed digitally through the computer. To accomplish this, Loopback/Soundflower/any other virtual audio device must be used. For this example setup, Soundflower will be used.
