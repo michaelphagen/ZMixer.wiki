@@ -1,4 +1,8 @@
 ## Install ZMixer
+
+## Video Instructions
+[![Link to Video instructions](https://img.youtube.com/vi/bwLDrwTL1v0/0.jpg)](https://www.youtube.com/watch?v=bwLDrwTL1v0)
+
 Open the following link - https://github.com/michaelphagen/ZMixer/releases/latest
 This will direct you to the latest version of ZMixer, which at the time of writing is 3.0, but may be a later version depending on when you are reading this.
 
